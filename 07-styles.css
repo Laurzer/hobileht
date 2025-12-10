@@ -1,0 +1,729 @@
+/* ===================================
+   RESET & BASE STYLES
+   =================================== */
+   * {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+/* Import Google Fonts */
+@import url('https://fonts.googleapis.com/css2?family=Caveat:wght@400;700&family=IBM+Plex+Mono:wght@400;600&display=swap');
+
+/* Climate Crisis Font */
+@import url('https://fonts.googleapis.com/css2?family=Climate+Crisis&display=swap');
+
+/* Asset Font from Google Fonts */
+@import url('https://fonts.googleapis.com/css2?family=Asset&display=swap');
+
+body {
+    font-family: 'IBM Plex Mono', monospace;
+    background-color: #1a2112;
+    color: #fffec1;
+    overflow-x: hidden;
+}
+
+/* ===================================
+   NAVIGATION
+   =================================== */
+.navbar {
+    position: fixed;
+    top: 30px;
+    left: 50%;
+    transform: translateX(-50%);
+    z-index: 1000;
+}
+
+.nav-container {
+    background-color: rgba(0, 0, 0, 0.58);
+    backdrop-filter: blur(8px);
+    border-radius: 360px;
+    padding: 14px 29px;
+    display: flex;
+    align-items: center;
+    gap: 40px;
+}
+
+.nav-link {
+    font-family: 'Inter', sans-serif;
+    font-weight: 500;
+    font-size: 24px;
+    color: #e1ffc1;
+    background: none;
+    border: none;
+    cursor: pointer;
+    transition: opacity 0.3s;
+}
+
+.nav-link:hover {
+    opacity: 0.8;
+}
+
+/* Dropdown */
+.dropdown {
+    position: relative;
+}
+
+.dropdown-toggle {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+
+.chevron {
+    transition: transform 0.3s;
+}
+
+.dropdown.active .chevron {
+    transform: rotate(180deg);
+}
+
+.dropdown-menu {
+    position: absolute;
+    top: calc(100% + 12px);
+    left: 50%;
+    transform: translateX(-50%);
+    background-color: rgba(0, 0, 0, 0.85);
+    backdrop-filter: blur(8px);
+    border-radius: 20px;
+    min-width: 200px;
+    display: none;
+    overflow: hidden;
+}
+
+.dropdown-menu.show {
+    display: block;
+}
+
+.dropdown-menu a {
+    display: block;
+    padding: 12px 24px;
+    font-family: 'Inter', sans-serif;
+    font-weight: 500;
+    font-size: 18px;
+    color: #e1ffc1;
+    text-decoration: none;
+    transition: background-color 0.3s;
+}
+
+.dropdown-menu a:hover {
+    background-color: rgba(225, 255, 193, 0.1);
+}
+
+/* ===================================
+   HERO SECTION
+   =================================== */
+.hero-section {
+    position: relative;
+    height: 810px;
+    width: 100%;
+    overflow: hidden;
+}
+
+.video-background {
+    position: absolute;
+    inset: 0;
+    overflow: hidden;
+}
+
+.video-background video {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.hero-content {
+    position: relative;
+    z-index: 10;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    height: 100%;
+}
+
+.hero-title {
+    font-family: 'Climate Crisis', cursive;
+    font-size: 96px;
+    color: #fffec1;
+    text-align: center;
+    font-variation-settings: 'YEAR' 1979;
+}
+
+.title-main {
+    margin: 0;
+}
+
+.hero-subtitle {
+    font-family: 'Caveat', cursive;
+    font-size: 64px;
+    color: #fffec1;
+    text-align: center;
+    margin-top: 16px;
+}
+
+/* ===================================
+   ABOUT SECTION
+   =================================== */
+.about-section {
+    position: relative;
+    padding: 80px 67px;
+}
+
+.about-greeting {
+    font-family: 'Caveat', cursive;
+    font-size: 150px;
+    color: #fffec1;
+    margin-bottom: 32px;
+}
+
+.about-content {
+    display: flex;
+    gap: 48px;
+    align-items: flex-start;
+}
+
+.about-text {
+    flex: 1;
+}
+
+.about-name {
+    margin-bottom: 32px;
+}
+
+.name-intro {
+    font-family: 'Caveat', cursive;
+    font-size: 96px;
+    color: #fffec1;
+}
+
+.name-main {
+    font-family: 'Asset', serif;
+    font-size: 96px;
+    color: #fffec1;
+    letter-spacing: 7.68px;
+}
+
+.about-description {
+    font-family: 'IBM Plex Mono', monospace;
+    font-size: 20px;
+    color: #fffec1;
+    line-height: 50px;
+    max-width: 709px;
+}
+
+.about-description p {
+    margin-bottom: 0;
+}
+
+/* About Images */
+.about-images {
+    position: relative;
+    flex-shrink: 0;
+    width: 550px;
+    height: 700px;
+    min-height: 700px;
+}
+
+.about-images img {
+    position: absolute;
+}
+
+/* Background/Base layer images */
+.about-images .img-1 {
+    left: 220px;
+    top: 0;
+    width: 306px;
+    height: 274px;
+    object-fit: cover;
+    z-index: 1;
+}
+
+.about-images .img-6 {
+    left: -77px;
+    top: 91px;
+    width: 260px;
+    height: 517px;
+    object-fit: cover;
+    z-index: 2;
+}
+
+.about-images .img-5 {
+    left: 245px;
+    top: 303px;
+    width: 256px;
+    height: 341px;
+    transform: rotate(180deg);
+    object-fit: cover;
+    z-index: 3;
+}
+
+/* Main photo with rotation */
+.about-images .img-2 {
+    left: 36px;
+    top: 91px;
+    width: 312px;
+    height: 471px;
+    transform: rotate(-6.625deg);
+    object-fit: cover;
+    z-index: 4;
+}
+
+/* Tape overlays - highest z-index */
+.about-images .img-3 {
+    left: 0;
+    top: 495px;
+    width: 236px;
+    height: 98px;
+    transform: rotate(202.641deg);
+    opacity: 0.9;
+    z-index: 5;
+}
+
+.about-images .img-4 {
+    left: 193px;
+    top: 38px;
+    width: 229px;
+    height: 95px;
+    transform: rotate(25.594deg);
+    opacity: 0.9;
+    z-index: 5;
+}
+
+/* ===================================
+   DIVIDER
+   =================================== */
+.divider {
+    width: 100%;
+    height: 4px;
+    background-color: #fffec1;
+}
+
+/* ===================================
+   SHOWCASE SECTION
+   =================================== */
+.showcase-section {
+    position: relative;
+    padding: 80px 46px;
+}
+
+.showcase-title {
+    margin-bottom: 48px;
+}
+
+.title-nature {
+    font-family: 'Asset', serif;
+    font-size: 96px;
+    color: #fffec1;
+    letter-spacing: 7.68px;
+    font-weight: normal;
+}
+
+.title-comma {
+    font-family: 'Caveat', cursive;
+    font-size: 96px;
+    color: #fffec1;
+}
+
+.title-framed {
+    font-family: 'Caveat', cursive;
+    font-size: 64px;
+    color: #fffec1;
+    margin-left: 10px;
+}
+
+.showcase-bars {
+    display: flex;
+    gap: 24px;
+    justify-content: center;
+    align-items: flex-end;
+}
+
+.bar {
+    border-radius: 25px;
+    position: relative;
+    overflow: hidden;
+    background-size: cover;
+    background-position: center;
+    transition: background-image 1s ease-in-out;
+}
+
+.bar::before {
+    content: '';
+    position: absolute;
+    inset: 0;
+    background-color: inherit;
+    z-index: 1;
+}
+
+.bar-1 {
+    background-color: rgba(225, 255, 193, 0.5);
+    width: 153px;
+    height: 199px;
+}
+
+.bar-2 {
+    background-color: rgba(225, 255, 193, 0.8);
+    width: 299px;
+    height: 391px;
+}
+
+.bar-3 {
+    background-color: #e1ffc1;
+    width: 396px;
+    height: 518px;
+}
+
+.bar-4 {
+    background-color: rgba(225, 255, 193, 0.8);
+    width: 299px;
+    height: 391px;
+}
+
+.bar-5 {
+    background-color: rgba(225, 255, 193, 0.5);
+    width: 153px;
+    height: 199px;
+}
+
+/* ===================================
+   GALLERY/COLLECTIONS SECTION
+   =================================== */
+.gallery-section {
+    position: relative;
+    padding: 80px 122px;
+}
+
+.gallery-title {
+    font-family: 'Asset', serif;
+    font-size: 90px;
+    color: #fffec1;
+    letter-spacing: 7.2px;
+    text-align: center;
+    margin-bottom: 64px;
+    font-weight: normal;
+}
+
+.collections-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 24px;
+    margin-bottom: 48px;
+}
+
+.collection-card {
+    background-color: rgba(225, 255, 193, 0.5);
+    border-radius: 25px;
+    aspect-ratio: 1;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    text-decoration: none;
+    transition: all 0.3s;
+    cursor: pointer;
+}
+
+.collection-card:hover {
+    background-color: rgba(225, 255, 193, 0.7);
+    transform: translateY(-5px);
+}
+
+.collection-name {
+    font-family: 'Climate Crisis', cursive;
+    font-size: 40px;
+    color: #fffec1;
+    margin-bottom: 8px;
+    font-variation-settings: 'YEAR' 1979;
+}
+
+.collection-label {
+    font-family: 'Caveat', cursive;
+    font-size: 40px;
+    color: #fffec1;
+}
+
+.collection-banner {
+    width: 100%;
+    background-color: rgba(225, 255, 193, 0.5);
+    border-radius: 25px;
+    height: 299px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 24px;
+    text-decoration: none;
+    transition: all 0.3s;
+    cursor: pointer;
+}
+
+.collection-banner:hover {
+    background-color: rgba(225, 255, 193, 0.7);
+    transform: translateY(-5px);
+}
+
+.banner-title-main {
+    font-family: 'Climate Crisis', cursive;
+    font-size: 128px;
+    color: #1a2112;
+    font-variation-settings: 'YEAR' 1979;
+}
+
+.banner-title-sub {
+    font-family: 'Caveat', cursive;
+    font-size: 96px;
+    color: #1a2112;
+}
+
+/* ===================================
+   CONTACT SECTION
+   =================================== */
+.contact-section {
+    position: relative;
+    height: 232px;
+    border-top: 4px solid #fffec1;
+}
+
+.contact-video {
+    position: absolute;
+    inset: 0;
+    opacity: 0.5;
+    overflow: hidden;
+}
+
+.contact-video video {
+    width: 100%;
+    height: 353.71%;
+    position: absolute;
+    top: -178.78%;
+    left: 0;
+}
+
+.contact-overlay {
+    position: absolute;
+    inset: 0;
+    background: linear-gradient(to right, 
+        #1a2112 11.059%, 
+        rgba(62, 66, 58, 0.53) 68.272%, 
+        transparent),
+        linear-gradient(to left, 
+        #1a2112 11.059%, 
+        rgba(62, 66, 58, 0.53) 68.272%, 
+        transparent);
+}
+
+.contact-content {
+    position: relative;
+    z-index: 10;
+    height: 100%;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    padding: 0 42px;
+}
+
+.contact-title {
+    font-family: 'Climate Crisis', cursive;
+    font-size: 64px;
+    color: #fffec1;
+    margin-bottom: 16px;
+    font-variation-settings: 'YEAR' 1979;
+}
+
+.contact-email {
+    font-family: 'IBM Plex Mono', monospace;
+    font-size: 24px;
+    color: #fffec1;
+    line-height: 50px;
+    margin-bottom: 16px;
+}
+
+.social-links {
+    display: flex;
+    gap: 17px;
+}
+
+.social-links a {
+    width: 30px;
+    height: 30px;
+    transition: opacity 0.3s;
+}
+
+.social-links a:hover {
+    opacity: 0.8;
+}
+
+.social-links img {
+    width: 100%;
+    height: 100%;
+}
+
+/* ===================================
+   COLLECTION PAGE STYLES
+   =================================== */
+.back-button {
+    position: fixed;
+    top: 32px;
+    left: 32px;
+    z-index: 50;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    background-color: rgba(0, 0, 0, 0.58);
+    color: #e1ffc1;
+    padding: 12px 24px;
+    border-radius: 360px;
+    text-decoration: none;
+    font-family: 'Inter', sans-serif;
+    font-weight: 500;
+    font-size: 18px;
+    backdrop-filter: blur(8px);
+    transition: background-color 0.3s;
+}
+
+.back-button:hover {
+    background-color: rgba(0, 0, 0, 0.75);
+}
+
+.collection-hero {
+    position: relative;
+    height: 500px;
+    width: 100%;
+    overflow: hidden;
+    margin-bottom: 64px;
+}
+
+.collection-hero .video-background {
+    background: linear-gradient(to bottom, 
+        rgba(26, 33, 18, 0.3), 
+        rgba(26, 33, 18, 0.8));
+}
+
+.collection-hero-content {
+    position: relative;
+    z-index: 10;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    height: 100%;
+    text-align: center;
+}
+
+.collection-hero-title {
+    font-family: 'Climate Crisis', cursive;
+    font-size: 96px;
+    color: #e1ffc1;
+    margin-bottom: 16px;
+    font-variation-settings: 'YEAR' 1979;
+}
+
+.collection-hero-subtitle {
+    font-family: 'Caveat', cursive;
+    font-size: 64px;
+    color: #e1ffc1;
+}
+
+/* Sunset Special Hero */
+.sunset-hero {
+    flex-direction: row;
+    gap: 24px;
+}
+
+.sunset-title-main {
+    font-family: 'Climate Crisis', cursive;
+    font-size: 128px;
+    color: #e1ffc1;
+    font-variation-settings: 'YEAR' 1979;
+}
+
+.sunset-title-sub {
+    font-family: 'Caveat', cursive;
+    font-size: 96px;
+    color: #e1ffc1;
+}
+
+/* ===================================
+   MASONRY GALLERY
+   =================================== */
+.masonry-gallery {
+    padding: 0 32px 64px;
+    display: flex;
+    gap: 20px;
+}
+
+.masonry-column {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+.masonry-column img {
+    width: 100%;
+    height: auto;
+    border-radius: 15px;
+    cursor: pointer;
+    transition: transform 0.3s;
+}
+
+.masonry-column img:hover {
+    transform: scale(1.05);
+}
+
+/* ===================================
+   RESPONSIVE DESIGN
+   =================================== */
+@media (max-width: 1200px) {
+    .nav-container {
+        gap: 20px;
+        padding: 10px 20px;
+    }
+    
+    .nav-link {
+        font-size: 18px;
+    }
+    
+    .about-content {
+        flex-direction: column;
+    }
+    
+    .collections-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media (max-width: 768px) {
+    .hero-title {
+        font-size: 48px;
+    }
+    
+    .hero-subtitle {
+        font-size: 32px;
+    }
+    
+    .about-greeting {
+        font-size: 80px;
+    }
+    
+    .name-intro,
+    .name-main {
+        font-size: 48px;
+    }
+    
+    .showcase-title {
+        font-size: 36px;
+    }
+    
+    .collections-grid {
+        grid-template-columns: 1fr;
+    }
+    
+    .masonry-gallery {
+        flex-direction: column;
+    }
+}

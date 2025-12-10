@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Laura-Liis Savotškin - Photography</title>
+    <link rel="stylesheet" href="07-styles.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Caveat:wght@400;700&family=IBM+Plex+Mono:wght@400;600&family=Climate+Crisis&family=Asset&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <button class="nav-link" onclick="scrollToSection('about')">About me</button>
+            <button class="nav-link" onclick="scrollToSection('showcase')">Showcase</button>
+            
+            <div class="dropdown">
+                <button class="nav-link dropdown-toggle" onclick="toggleDropdown(event)">
+                    Gallery
+                    <svg class="chevron" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <polyline points="6 9 12 15 18 9"></polyline>
+                    </svg>
+                </button>
+                <div class="dropdown-menu" id="galleryDropdown">
+                    <a href="#gallery" onclick="closeDropdown(); scrollToSection('gallery'); return false;">Spring</a>
+                    <a href="#gallery" onclick="closeDropdown(); scrollToSection('gallery'); return false;">Summer</a>
+                    <a href="#gallery" onclick="closeDropdown(); scrollToSection('gallery'); return false;">Autumn</a>
+                    <a href="#gallery" onclick="closeDropdown(); scrollToSection('gallery'); return false;">Winter</a>
+                    <a href="#gallery" onclick="closeDropdown(); scrollToSection('gallery'); return false;">Sunset Special</a>
+                </div>
+            </div>
+            
+            <button class="nav-link" onclick="scrollToSection('contact')">Contact</button>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="hero" class="hero-section">
+        <div class="video-background">
+            <video autoplay loop muted playsinline>
+                <source src="videos/IMG_0134 (1).mp4" type="video/mp4">
+            </video>
+        </div>
+        <div class="hero-content">
+            <div class="hero-title">
+                <p class="title-main">LAURA-LIIS</p>
+                <p class="title-main">SAVOTŠKIN</p>
+            </div>
+            <p class="hero-subtitle">Photography</p>
+        </div>
+    </section>
+
+    <!-- About Me Section -->
+    <section id="about" class="about-section">
+        <p class="about-greeting">Hi!</p>
+        
+        <div class="about-content">
+            <div class="about-text">
+                <div class="about-name">
+                    <span class="name-intro">I'm </span>
+                    <span class="name-main">Laura</span>
+                </div>
+                
+                <div class="about-description">
+                    <p>I grew up in the countryside, where nature was my closest companion. I've always loved capturing it through my phone or camera. It started with simple walks in the forest—whenever I saw animals or sunlight breaking through the trees, I'd pull out my phone and try to photograph the moment exactly as I saw it.</p>
+                    <p>&nbsp;</p>
+                    <p>That's how it became a hobby: whenever the weather and mood aligned, I grabbed my camera and headed into the woods—fresh air, birdsong, a peaceful walk, and in the end a collection of photos I could enjoy later.</p>
+                </div>
+            </div>
+
+            <div class="about-images">
+                <img src="photos/IMG_1265.jpg" alt="Decoration" class="img-1">
+                <img src="photos/IMG_7252.jpg" alt="Photo 1" class="img-2">
+                <img src="photos/vecteezy_washi-tape-watercolor-element-for-decorate_19859077.png" alt="Tape 1" class="img-3">
+                <img src="photos/vecteezy_washi-tape-watercolor-element-for-decorate_19859077.png" alt="Tape 2" class="img-4">
+                <img src="photos/IMG_4273_2.jpg" alt="Photo 2" class="img-5">
+                <img src="photos/IMG_3665.jpg" alt="Photo 3" class="img-6">
+            </div>
+        </div>
+    </section>
+
+    <!-- Divider -->
+    <div class="divider"></div>
+
+    <!-- Showcase Section -->
+    <section id="showcase" class="showcase-section">
+        <div class="showcase-title">
+            <span class="title-nature">Nature</span><span class="title-comma">,</span>
+            <span class="title-framed">Framed by Me</span>
+        </div>
+
+        <div class="showcase-bars">
+            <div class="bar bar-1"></div>
+            <div class="bar bar-2"></div>
+            <div class="bar bar-3"></div>
+            <div class="bar bar-4"></div>
+            <div class="bar bar-5"></div>
+        </div>
+    </section>
+
+    <!-- Divider -->
+    <div class="divider"></div>
+
+    <!-- Gallery/Collections Section -->
+    <section id="gallery" class="gallery-section">
+        <p class="gallery-title">Collections</p>
+
+        <div class="collections-grid">
+            <a href="02-collection-spring.html" class="collection-card">
+                <p class="collection-name">Spring</p>
+                <p class="collection-label">Collection</p>
+            </a>
+            <a href="03-collection-summer.html" class="collection-card">
+                <p class="collection-name">Summer</p>
+                <p class="collection-label">Collection</p>
+            </a>
+            <a href="04-collection-autumn.html" class="collection-card">
+                <p class="collection-name">Autumn</p>
+                <p class="collection-label">Collection</p>
+            </a>
+            <a href="05-collection-winter.html" class="collection-card">
+                <p class="collection-name">Winter</p>
+                <p class="collection-label">Collection</p>
+            </a>
+        </div>
+
+        <a href="06-collection-sunset.html" class="collection-banner">
+            <p class="banner-title-main">Sunset</p>
+            <p class="banner-title-sub">Special</p>
+        </a>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="contact-section">
+        <div class="contact-video">
+            <video autoplay loop muted playsinline>
+                <source src="videos/background-video.mp4" type="video/mp4">
+            </video>
+        </div>
+        <div class="contact-overlay"></div>
+        
+        <div class="contact-content">
+            <p class="contact-title">Contact</p>
+            <p class="contact-email">Lauratskaa@gmail.com</p>
+            
+            <div class="social-links">
+                <a href="https://instagram.com" target="_blank" rel="noopener noreferrer">
+                    <img src="photos/instagram-icon.png" alt="Instagram">
+                </a>
+                <a href="https://facebook.com" target="_blank" rel="noopener noreferrer">
+                    <img src="photos/facebook-icon.png" alt="Facebook">
+                </a>
+                <a href="https://pinterest.com" target="_blank" rel="noopener noreferrer">
+                    <img src="photos/pinterest-icon.png" alt="Pinterest">
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <script src="08-script.js"></script>
+</body>
+</html>
