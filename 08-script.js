@@ -58,11 +58,11 @@ window.addEventListener('scroll', function() {
 
 // Showcase Image Rotation
 const showcaseImages = [
-    'https://images.unsplash.com/photo-1506905925346-21bda4d32df4?w=800&h=1000&fit=crop',
-    'https://images.unsplash.com/photo-1470071459604-3b5ec3a7fe05?w=800&h=1000&fit=crop',
-    'https://images.unsplash.com/photo-1441974231531-c6227db76b6e?w=800&h=1000&fit=crop',
-    'https://images.unsplash.com/photo-1426604966848-d7adac402bff?w=800&h=1000&fit=crop',
-    'https://images.unsplash.com/photo-1469474968028-56623f02e42e?w=800&h=1000&fit=crop'
+    'photos/5D0A900A-AFBF-4DCB-8716-AD05478D05EC_1_201_a.jpeg',
+    'photos/7B6FB87E-BC2C-4F21-BD13-A9A026C6A929.jpeg',
+    'photos/85C247F1-9B9B-4856-99ED-E7D9521A86DB.jpeg',
+    'photos/moon.jpg',
+    'photos/winter.jpg'
 ];
 
 let currentRotationIndex = 0;
