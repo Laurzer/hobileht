@@ -58,11 +58,11 @@ window.addEventListener('scroll', function() {
 
 // Showcase Image Rotation
 const showcaseImages = [
-    'photos/5D0A900A-AFBF-4DCB-8716-AD05478D05EC_1_201_a.jpeg',
-    'photos/7B6FB87E-BC2C-4F21-BD13-A9A026C6A929.jpeg',
-    'photos/85C247F1-9B9B-4856-99ED-E7D9521A86DB.jpeg',
-    'photos/moon.jpg',
-    'photos/winter.jpg'
+    'photos/Avalehe pildid/5D0A900A-AFBF-4DCB-8716-AD05478D05EC_1_201_a.jpeg',
+    'photos/Avalehe pildid/7B6FB87E-BC2C-4F21-BD13-A9A026C6A929.jpeg',
+    'photos/Avalehe pildid/85C247F1-9B9B-4856-99ED-E7D9521A86DB.jpeg',
+    'photos/Avalehe pildid/moon.jpg',
+    'photos/Avalehe pildid/winter.jpg'
 ];
 
 let currentRotationIndex = 0;
